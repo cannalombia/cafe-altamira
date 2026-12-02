@@ -18,7 +18,7 @@
        EJEMPLO RESUELTO 1 · Encabezado y navegación
        - <header> es un landmark: el lector de pantalla lo anuncia como "banner".
        - <nav> con aria-label distingue este menú de otros menús de la página.
-       - Los enlaces van en una lista <ul>: el lector anuncia "lista, 4 elementos".
+       - Los enlaces van en una lista <ul>: el lector anuncia "lista, 5 elementos".
        ============================================================ -->
   <header class="encabezado">
     <a class="logo" href="index.html">
@@ -29,6 +29,7 @@
       <ul class="menu">
         <li><a href="index.html" aria-current="page">Inicio</a></li>
         <li><a href="#cafes">Cafés</a></li>
+        <li><a href="eventos.html">Catas</a></li>
         <li><a href="#historia">Historia</a></li>
         <li><a href="#suscripcion">Suscripción</a></li>
       </ul>
@@ -37,7 +38,7 @@
 
   <!-- TODO G1 (parte 2): este div es el contenido principal.
        Conviértelo en <main id="contenido"> (y cierra con </main>). -->
-  <main id="contenido">
+  <main id="contenido" tabindex="-1">
 
     <!-- TODO G1 (parte 3): el título de la portada es un div con letra grande.
          Debe ser el ÚNICO <h1> de la página. -->

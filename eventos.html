@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catas de café · Café Altamira</title>
+  <meta name="description" content="Conoce las tres catas de Café Altamira, sus horarios, cupos y precios, y prueba el formulario de inscripción.">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <a class="logo" href="index.html">
+      <img src="img/grano.svg" alt="" width="28" height="28">
+      Café Altamira
+    </a>
+    <nav aria-label="Principal">
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#cafes">Cafés</a></li>
+        <li><a href="eventos.html" aria-current="page">Catas</a></li>
+        <li><a href="index.html#historia">Historia</a></li>
+        <li><a href="index.html#suscripcion">Suscripción</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <div class="hero hero-eventos">
+      <h1>Catas de café en Altamira</h1>
+      <p>Explora los aromas y sabores de tres cafés especiales de Risaralda.</p>
+      <a class="boton" href="#inscripcion">Ir al formulario de inscripción</a>
+    </div>
+
+    <section class="seccion" aria-labelledby="titulo-catas">
+      <h2 id="titulo-catas">Programación de catas</h2>
+      <div class="productos catas">
+        <article class="producto">
+          <img src="img/cafe-clasico.svg" width="300" height="220" alt="Bolsa marrón de café Altamira Clásico con un grano en la etiqueta">
+          <h3>Altamira Clásico</h3>
+          <p>Una introducción a la cata con notas de chocolate y panela.</p>
+          <dl class="datos-cata">
+            <div><dt>Fecha</dt><dd><time datetime="2026-11-20T16:00">20 nov 2026 · 4:00 p. m.</time></dd></div>
+            <div><dt>Cupos</dt><dd>12 personas</dd></div>
+            <div><dt>Precio</dt><dd class="precio">$25.000 COP</dd></div>
+          </dl>
+        </article>
+
+        <article class="producto">
+          <img src="img/cafe-geisha.svg" width="300" height="220" alt="Bolsa verde de café Geisha de Altura con un grano en la etiqueta">
+          <h3>Geisha de Altura</h3>
+          <p>Reconoce el aroma a jazmín y las notas de durazno de esta variedad.</p>
+          <dl class="datos-cata">
+            <div><dt>Fecha</dt><dd><time datetime="2026-11-21T10:00">21 nov 2026 · 10:00 a. m.</time></dd></div>
+            <div><dt>Cupos</dt><dd>8 personas</dd></div>
+            <div><dt>Precio</dt><dd class="precio">$40.000 COP</dd></div>
+          </dl>
+        </article>
+
+        <article class="producto">
+          <img src="img/cafe-honey.svg" width="300" height="220" alt="Bolsa terracota de café Honey La Esmeralda con un grano en la etiqueta">
+          <h3>Honey La Esmeralda</h3>
+          <p>Descubre cómo el proceso honey resalta las notas de miel y frutos rojos.</p>
+          <dl class="datos-cata">
+            <div><dt>Fecha</dt><dd><time datetime="2026-11-21T14:00">21 nov 2026 · 2:00 p. m.</time></dd></div>
+            <div><dt>Cupos</dt><dd>10 personas</dd></div>
+            <div><dt>Precio</dt><dd class="precio">$30.000 COP</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <div class="inscripcion-fondo">
+      <section class="seccion inscripcion" id="inscripcion" aria-labelledby="titulo-inscripcion" tabindex="-1">
+        <h2 id="titulo-inscripcion">Inscripción a una cata</h2>
+        <p>Este formulario es de práctica. Usa datos de ejemplo y completa todos los campos.</p>
+
+        <form class="formulario-catas" id="formulario-catas" aria-labelledby="titulo-inscripcion" method="post">
+          <div class="campo-cata">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+          </div>
+
+          <div class="campo-cata">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" autocomplete="email" spellcheck="false" required>
+          </div>
+
+          <fieldset>
+            <legend>Elige una cata</legend>
+            <label class="opcion-cata" for="clasico">
+              <input type="radio" id="clasico" name="cata" value="clasico" required>
+              Altamira Clásico
+            </label>
+            <label class="opcion-cata" for="geisha">
+              <input type="radio" id="geisha" name="cata" value="geisha" required>
+              Geisha de Altura
+            </label>
+            <label class="opcion-cata" for="honey">
+              <input type="radio" id="honey" name="cata" value="honey" required>
+              Honey La Esmeralda
+            </label>
+          </fieldset>
+
+          <label class="opcion-cata" for="tratamiento">
+            <input type="checkbox" id="tratamiento" name="tratamiento" required>
+            Acepto el tratamiento de datos
+          </label>
+
+          <button class="boton" type="submit" disabled>Inscribirme</button>
+          <p class="estado-inscripcion" id="estado-inscripcion" role="status"></p>
+          <noscript>Activa JavaScript para probar el envío del formulario.</noscript>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div>
+      <h2>Visítanos</h2>
+      <address>
+        <div>Carrera 7 # 12-45, Santuario, Risaralda</div>
+        <div>Tel. 606 368 0000</div>
+      </address>
+    </div>
+    <table>
+      <caption>Horario</caption>
+      <tr>
+        <th scope="row">Lunes a viernes</th>
+        <td>8:00 a. m. – 6:00 p. m.</td>
+      </tr>
+      <tr>
+        <th scope="row">Sábados</th>
+        <td>9:00 a. m. – 2:00 p. m.</td>
+      </tr>
+    </table>
+  </footer>
+
+  <script>
+    const formulario_catas = document.getElementById('formulario-catas');
+    const estado_inscripcion = document.getElementById('estado-inscripcion');
+
+    formulario_catas.addEventListener('submit', (evento) => {
+      evento.preventDefault();
+      const cata_elegida = formulario_catas.querySelector('input[name="cata"]:checked');
+      const nombre_cata = cata_elegida.labels[0].textContent.trim();
+      estado_inscripcion.textContent = `Inscripción de prueba completada para ${nombre_cata}.`;
+      formulario_catas.reset();
+    });
+
+    formulario_catas.addEventListener('input', () => {
+      estado_inscripcion.textContent = '';
+    });
+
+    formulario_catas.querySelector('button').disabled = false;
+  </script>
+</body>
+</html>

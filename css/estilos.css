@@ -67,6 +67,7 @@ body {
 .menu a { color: #fff; text-decoration: none; }
 .menu a:hover,
 .menu a[aria-current="page"] { text-decoration: underline; }
+.encabezado a:focus-visible { outline-color: var(--crema); }
 
 /* ----- Portada ----- */
 .hero {
@@ -170,3 +171,98 @@ body {
 .pie caption { text-align: left; font-weight: 700; margin-bottom: .5rem; }
 .pie th,
 .pie td { text-align: left; padding: .25rem 1rem .25rem 0; }
+
+/* ----- Catas e inscripción ----- */
+.hero-eventos {
+  padding: clamp(2.75rem, 7vw, 5rem) 1rem;
+}
+.hero-eventos p {
+  max-width: 42ch;
+  margin: .5rem auto 1.5rem;
+}
+.hero-eventos .boton:hover { background: #f3e1b5; }
+.hero-eventos .boton:focus-visible { outline-color: var(--crema); }
+
+.catas {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+}
+.catas .producto img { display: block; }
+.datos-cata { margin: 1rem 0 0; }
+.datos-cata div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: .75rem;
+  padding: .5rem 0;
+  border-top: 1px solid #e6dccf;
+}
+.datos-cata dt { font-weight: 700; }
+.datos-cata dd { margin: 0; }
+
+.inscripcion-fondo { background: var(--crema); }
+.inscripcion { max-width: 44rem; }
+.inscripcion h2 { margin-bottom: .5rem; }
+.inscripcion p { margin: 0 0 1rem; }
+.formulario-catas {
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid #e6dccf;
+  border-radius: .75rem;
+  background: #fff;
+}
+.campo-cata label {
+  display: block;
+  margin-bottom: .25rem;
+  font-weight: 600;
+}
+.campo-cata input {
+  width: 100%;
+  padding: .7rem .85rem;
+  border: 2px solid #8a7a6d;
+  border-radius: .5rem;
+  font: inherit;
+}
+.formulario-catas fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: .5rem .75rem;
+  border: 1px solid #8a7a6d;
+  border-radius: .5rem;
+}
+.formulario-catas legend { padding: 0 .25rem; font-weight: 700; }
+.opcion-cata {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+.opcion-cata input {
+  flex: 0 0 auto;
+  width: 1.125rem;
+  height: 1.125rem;
+  margin: 0;
+  accent-color: var(--verde);
+}
+.formulario-catas .boton {
+  justify-self: start;
+  background: var(--cafe);
+  color: #fff;
+}
+.formulario-catas .boton:hover { background: var(--cafe-oscuro); }
+.formulario-catas .boton:disabled { cursor: default; }
+.formulario-catas .estado-inscripcion { margin: 0; }
+.estado-inscripcion:not(:empty) {
+  padding: .75rem;
+  border-left: 4px solid var(--verde);
+  background: var(--crema);
+}
+
+@media (max-width: 36rem) {
+  .encabezado,
+  .seccion,
+  .pie { padding-inline: 1rem; }
+
+  .formulario input { min-width: min(260px, 100%); }
+}
